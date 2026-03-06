@@ -6,7 +6,7 @@ Add this token to the cpu_alert script.
 
 ```
 chmod +x cpu_alert.sh
-crontab -e
+sudo nano /etc/crontab
 ```
 Insert:
 
